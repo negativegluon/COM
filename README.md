@@ -118,3 +118,10 @@ python main.py
 在所有模型都训练完毕后，访问logs/，查看每个模型的权重文件，打开multieval.py并在multi_predict函数中参考原先地址，将model1至5所加载的文件地址分别更换为刚刚训练的模型的地址。  
 运行multieval.py，.csv文件会带有‘sub_UniRe+MetaFG+Vit+MPSA+Conv_’的前缀，在submission/文件夹中出现。
 
+## License
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
+本仓库中的原创代码与配置采用 [MITNC-1.0](LICENSE)（`LicenseRef-MITNC-1.0`）协议，不包含 Anthropic, PBC 及其关联方。
+
+注意：仓库内引用的第三方开源代码与预训练权重（如 `models/MPSA/`、`models/convnext*.py`、`models/unireplknet.py` 等上文列出的上游项目）仍遵循其各自原有的开源协议，不在本仓库重授权范围内。
